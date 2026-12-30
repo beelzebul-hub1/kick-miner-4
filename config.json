@@ -1,0 +1,270 @@
+{
+  "Language": "en",
+  "Debug": false,
+  "WebDashboard": {
+    "enabled": true,
+    "port": 5000
+  },
+  "RenderDashboard": {
+    "enabled": true,
+    "url": "https://render-1-ethy.onrender.com/api/update",
+    "interval": 30
+  },
+  "Telegram": {
+    "enabled": false,
+    "bot_token": "YOUR_TELEGRAM_BOT_TOKEN",
+    "chat_id": "YOUR_TELEGRAM_USER_ID",
+    "allowed_users": [
+      123456789
+    ]
+  },
+  "Discord": {
+    "enabled": false,
+    "webhook_url": "https://discord.com/api/webhooks/XXXX/YYYY",
+    "username": "",
+    "avatar_url": "",
+    "notify_points": true,
+    "notify_status_change": true,
+    "notify_errors": true,
+    "notify_startup": true,
+    "min_points_gain": 10,
+    "color_success": 3461464,
+    "color_info": 5793266,
+    "color_warning": 16763904,
+    "color_error": 15746887
+  },
+  "Proxy": {
+    "enabled": false,
+    "url": "socks5://user:password@host:port"
+  },
+  "ProxyPool": {
+    "enabled": true,
+    "file": "proxies.txt"
+  },
+  "Accounts": [
+    {
+      "alias": "3beelzebul 1",
+      "token": "kat_II27XfZL73QxNWliixMNF-4TlnGxps9NXNQs2BxCsd8",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "top1slapper"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "3beelzebul 2",
+      "token": "kat_VWccHTc317BiGL4h-EkjWrQyY79snJgScfwJldDMa-c",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "top1slapper"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "3beelzebul 3",
+      "token": "kat__MMW77Fe_lx7HlXrxFzBaBnhvK28Bil_phAojz15pDw",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "top1slapper"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "3beelzebul 4",
+      "token": "kat_Ehaqiw8laH4Rx0LHx3nA4ArakbfbfwDJp4mYpxfH6sQ",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "top1slapper"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "3beelzebul 5",
+      "token": "kat_btJMFChFCQ7CruMKiX2zT-2uB8KrKrKnOfkz4wW4Fjo",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "top1slapper"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "3beelzebul 6",
+      "token": "kat_gnGRWNCD1tp5EGIHz582-kufEtbjjLJXDbpUIoWSz_A",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "shayph"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "3beelzebul 7",
+      "token": "kat_f_yGNHCWmaLIxUGpcLlrXLRftHIS2QB5Xz6ucDD54Fk",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "shayph"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "3beelzebul 8",
+      "token": "kat_mw1s2gMLDRsmASt_QbBOR8SpU7pZYB37girVixFQOu0",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "shayph"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "3beelzebul 9",
+      "token": "kat_TYxkpVgji6SEowi8bNWfbMKIlHTuP2SAU5T8PhVVpmc",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "shayph"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "3beelzebul 10",
+      "token": "kat_fGWS-Aj1FNN0m2Wv84ModPJd2EizLjlF8HJphPOntdo",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "shayph"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "3beelzebul 11",
+      "token": "kat_sQy2MtXXZ7UmTgodKrTFobyrTDWi8MjeST_0VylTuv4",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "shayph"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "3beelzebul 12",
+      "token": "kat_LIoMw6z_Iohxt-KTt7hkqmbYI6RUYfGO3XPwiANQtf4",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "shayph"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "3beelzebul 13",
+      "token": "kat_m_YMPR7c1o5U1NdHqHt39AGYPmQNGUQC-Z6PLT7gwSY",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "shayph"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "3beelzebul 14",
+      "token": "kat_eJM8Us6QQrEG716nJZJD9ViOhi9kR_KJJKB8CLstovU",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "shayph"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "3beelzebul 15",
+      "token": "kat_L_17wLqfEUC3Y_Au5VlqO8YpUsuQcH8LGep4tGVmjPk",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "shayph"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "3beelzebul 16",
+      "token": "kat_YQUlpSJqP2NUzyCGFYtk4jDd9hT0dRuhwzhDP-dGEKU",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "shayph"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "3beelzebul 17",
+      "token": "kat_A8IfV4zNIAZq8RrsZNZOjMRkAHzOb5TwWk-fr3sl1lc",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "shayph"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "3beelzebul 18",
+      "token": "kat_VIhj3lAcAuss9iR2BBatcT3ItwZKRsjJ8M7ivV3s2QQ",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "shayph"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "3beelzebul 19",
+      "token": "kat_8xG3vYdCZ_7JvUaTwh3oxqJd6YSTVDnufm0dst391nI",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "shayph"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "3beelzebul 20",
+      "token": "kat_IkeKyvD0ld7OFOhqXjUTACEGiGjRkdaV7zJtaU9Y5fs",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "shayph"
+      ],
+      "max_concurrent": 3
+    }
+  ],
+  "Check_interval": 120,
+  "Reconnect_cooldown": 600,
+  "Connection_stagger_min": 1,
+  "Connection_stagger_max": 3
+}
